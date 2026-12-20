@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Foro</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="banner">
+    <div class="wrap banner-inner">
+      <a href="#/" class="logo"><span class="logo-mark">F</span><span class="logo-text">Foro<small>La comunidad que nunca duerme</small></span></a>
+      <div id="user-nav" class="userbox"></div>
+    </div>
+  </header>
+  <nav class="navbar">
+    <div class="wrap navbar-inner">
+      <a href="#/">Inicio</a>
+      <a href="#/ultimos">Últimos mensajes</a>
+      <a href="#/nuevo">Nuevo hilo</a>
+      <form id="search-form" class="search" role="search">
+        <input id="search-input" type="search" placeholder="Buscar en el foro…" aria-label="Buscar">
+        <button class="btn small" type="submit">Buscar</button>
+      </form>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <div id="flash" class="flash" hidden></div>
+    <div id="view"></div>
+  </main>
+
+  <footer class="wrap footer">
+    <a href="#/">Inicio</a> · <a href="#/ultimos">Últimos mensajes</a> · Sé respetuoso con los demás foreros
+  </footer>
+
+  <dialog id="auth-dialog">
+    <form id="auth-form" method="dialog">
+      <h2 id="auth-title">Iniciar sesión</h2>
+      <p id="auth-help" class="muted small"></p>
+      <label>Usuario <input name="username" required minlength="3" maxlength="20" autocomplete="username" list="known-users"></label>
+      <datalist id="known-users"></datalist>
+      <label id="keyfile-row">Archivo de clave <span class="muted small">(solo si tu clave no está en este navegador)</span>
+        <input name="keyfile" type="file" accept=".json,application/json">
+      </label>
+      <p id="auth-error" class="error" hidden></p>
+      <div class="row">
+        <button type="submit" class="btn primary" id="auth-submit">Entrar</button>
+        <button type="button" class="btn" id="auth-cancel">Cancelar</button>
+      </div>
+      <p class="muted small"><a href="#" id="auth-toggle">¿No tienes cuenta? Regístrate</a></p>
+    </form>
+  </dialog>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

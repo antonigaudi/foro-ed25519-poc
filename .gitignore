@@ -1,0 +1,17 @@
+# Bases de datos locales (contienen usuarios, sesiones y mensajes)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.bak*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editor / SO
+.vscode/
+.idea/
+.DS_Store
