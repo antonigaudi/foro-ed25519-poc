@@ -17,6 +17,30 @@ La parte interesante es la **autenticación con claves asimétricas (Ed25519)**:
 - CSP estricta (`script-src 'self'`), `X-Content-Type-Options: nosniff` y `Referrer-Policy`.
 - Transacciones SQLite por petición y consultas parametrizadas.
 
+## Capturas
+
+> Datos de demostración: los usuarios y los mensajes son ficticios.
+
+**Portada con los subforos**
+
+![Portada](docs/capturas/inicio.png)
+
+**Registro sin contraseña: el navegador genera el par de claves Ed25519**
+
+![Registro](docs/capturas/registro.png)
+
+**Un hilo con respuestas**
+
+![Hilo](docs/capturas/hilo.png)
+
+| Subforo | Nuevo hilo |
+|---|---|
+| ![Subforo](docs/capturas/subforo.png) | ![Nuevo hilo](docs/capturas/nuevo-hilo.png) |
+
+| Perfil de usuario | Últimos mensajes |
+|---|---|
+| ![Perfil](docs/capturas/perfil.png) | ![Últimos mensajes](docs/capturas/ultimos.png) |
+
 ## Requisitos
 
 - Python 3.10 o superior
@@ -41,6 +65,7 @@ server.py          Servidor HTTP, API REST y esquema SQLite
 static/index.html  SPA
 static/app.js      Lógica del cliente (claves Ed25519, firma de retos, vistas)
 static/style.css   Estilos
+docs/capturas/     Capturas de pantalla
 ```
 
 ## API
